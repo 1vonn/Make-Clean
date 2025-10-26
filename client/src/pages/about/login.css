@@ -1,0 +1,118 @@
+
+.login{
+  padding: 20px;
+  background-image:linear-gradient(
+    rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)), url("../../assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+  color: white;
+}
+.login-container{
+  background-color: rgb(54, 54, 54);
+  padding: 18px;
+  
+  width: 90%;
+  max-width: 400px;
+}
+/* .login-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+} */
+
+.login-container h2 {
+ margin-top: 0;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  color: orange;
+  font-size: 1rem;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-size: .8rem;
+  color: white;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ff7300;
+  box-shadow: 0 0 5px rgba(255, 115, 0, 0.5);
+}
+
+.button-login {
+  width: 30%;
+  padding: 12px;
+  font-size: .7rem;
+  background-color: orange;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e66000;
+}
+
+p {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+  font-size: .8rem;
+}
+
+p a {
+  color: #28a745;
+ font-size: .7rem;
+  text-decoration: none;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  button {
+    font-size: 16px;
+  }
+}

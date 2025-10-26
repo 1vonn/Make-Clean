@@ -1,0 +1,67 @@
+.service {
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  text-align: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.4rem;
+}
+
+.service h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.service-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.service-list1, .service-list2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+}
+
+.service-list img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.service-list h2 {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.service-list p {
+  margin-top: 10px;
+  font-size: .8rem;
+}
+
+.service-list p a {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.service-list p a:hover {
+  background-color: #0056b3;
+  font-size: 1rem;
+}

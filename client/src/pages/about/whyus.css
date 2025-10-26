@@ -1,0 +1,49 @@
+.whyus {
+    text-align: center;
+    padding: 40px;
+    background-color: #d6d0d0;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .whyus h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+ 
+  .whyus-list {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+ 
+  .whyus-list1 {
+    width: 250px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .whyus-list1:hover {
+    transform: translateY(-10px);
+  }
+  
+ 
+  .whyus-icon {
+    font-size: 60px;
+    color: #ff6600; /* Orange color for the icons */
+    margin-bottom: 10px;
+  }
+  
+  .whyus-list1 h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin: 0;
+  }

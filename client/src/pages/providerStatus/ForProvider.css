@@ -1,0 +1,45 @@
+/* ForProvider.css */
+
+.for {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 20px; 
+    padding: 20px;
+    background-color: #f8f9fa; 
+    min-height: 100vh; 
+    text-align: center;
+}
+
+/* Subheading styles */
+.subheading {
+    width: 100%;
+    margin-bottom: 10px; 
+color: black;
+}
+
+.subheading h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #333; /* Dark gray text */
+}
+
+/* Container for ProviderStatus & ProviderOrder */
+.sections {
+    display: flex;
+    flex-direction: row; /* Stack components vertically */
+    align-items: center;
+    gap: 15px; /* Space between components */
+    width: 80%;
+    max-width: 600px;
+}
+
+/* Style for ProviderOrder & ProviderStatus components */
+.ProviderStatus, .ProviderOrder {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}

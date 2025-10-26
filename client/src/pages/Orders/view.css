@@ -1,0 +1,64 @@
+.order-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #bebcbc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .input-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  .order-details, .rating-section {
+    text-align: left;
+    margin-top: 20px;
+    padding: 15px;
+    background: rgb(235, 234, 234);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .rating-card {
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 4px solid #007bff;
+    background: #f1f1f1;
+    border-radius: 5px;
+  }
+  
+  p {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .error {
+    color: red;
+  }
+  

@@ -1,0 +1,64 @@
+/* admin.css */
+.admin-table-container {
+  margin: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.admin-user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.admin-user-table th,
+.admin-user-table td {
+  padding: 12px; /* Increased padding for better spacing */
+  border: 1px solid #ddd;
+  text-align: left;
+  font-size: 16px; /* Slightly larger text */
+}
+
+.admin-user-table th {
+  background-color: #4CAF50;
+  color: white;
+  font-size: 18px; /* Bigger font for headers */
+}
+
+.admin-user-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.admin-user-table tr:hover {
+  background-color: #ddd;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Bigger and more prominent Delete button */
+.delete-button {
+  background-color: #8a6262; /* Brighter red for visibility */
+  color: white;
+  border: none;
+  padding: 12px 18px; /* Increased padding for a larger button */
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px; /* Bigger text for readability */
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.delete-button:hover {
+  background-color: #cc0000; /* Darker red on hover */
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.delete-button:active {
+  background-color: #a30000; /* Even darker red when clicked */
+  transform: scale(0.98); /* Slight click effect */
+}

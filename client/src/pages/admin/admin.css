@@ -1,0 +1,48 @@
+
+.admin-dashboard{
+    padding: 20px;
+    background-image:linear-gradient(
+      rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)), url("../../assets/admin.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    color: white;
+}
+.admin-dashboard p{
+    font-size: 1.4rem;
+    color: rgb(233, 182, 88);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.admin-header {
+    list-style-type: none; 
+    padding: 0;
+    display: flex; 
+    flex-direction: column;
+    margin-bottom: 20px; 
+    margin-top: .1px
+  }
+  .admin-header h2{
+    text-align: center;
+  }
+  /* Style for each navigation item */
+  .header-nav-item {
+    margin-right: 20px; 
+  }
+  
+  /* Style for the links */
+  .header-nav-item a {
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold; 
+    font-size: 21px; 
+  }
+  .header-nav-item a:hover {
+    color: orange; /* Changes text color on hover */
+  }
+  
+  

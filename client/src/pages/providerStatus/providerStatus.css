@@ -1,0 +1,71 @@
+.service-status-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #aeaeb6;
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: #ffcc00;
+  }
+  
+ .service-status-container .input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: #2b2b3c;
+    color: #ffffff;
+    font-size: 1rem;
+  }
+  
+ .service-status-container .button {
+    background: #ffcc00;
+    color: #1e1e2e;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+ .service-status-container .button:hover {
+    background: #ffdd44;
+  }
+  
+  .service-status-container.error-message {
+    color: #ff4d4d;
+    margin-top: 10px;
+  }
+  
+  .service-status-container.service-details {
+    margin-top: 20px;
+    padding: 15px;
+    background: #2b2b3c;
+    border-radius: 8px;
+  }
+  
+  .service-status-container.service-details h3 {
+    margin-bottom: 10px;
+    color: #ffcc00;
+  }
+  
+ .service-status-container .service-details p {
+    margin: 5px 0;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  
+  .service-status-container.service-details strong {
+    color: #ffcc00;
+  }
+  

@@ -1,0 +1,36 @@
+.rejected-container {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  h2 {
+    text-align: center;
+    /* color: #dc3545; */
+  }
+  
+  .rejected-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .rejected-table th,
+  .rejected-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .rejected-table th {
+    background-color: #996a6a;
+    color: black;
+  }
+  
+  .rejected-status {
+    color:orange;
+    font-weight: bold;
+  }
+  

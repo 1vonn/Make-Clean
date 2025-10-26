@@ -1,0 +1,93 @@
+.admin-provider {
+  font-family: Arial, sans-serif;
+  background-color: #f3dede;
+  margin: 0;
+  padding: 20px;
+}
+
+.admin-links {
+  margin-bottom: 20px;
+}
+
+.admin-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-links ul li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 15px;
+}
+
+.admin-links ul li a {
+  text-decoration: none;
+  color:black;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.admin-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.admin-provider .h2 {
+  color: #333;
+}
+
+.servicetable {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.servicetable th, .servicetable td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.servicetable th {
+  background-color: #996a6a;
+  color: white;
+}
+
+.servicetable tr:hover {
+  background-color: #d6cbcb;
+}
+
+.servicetable .button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+button:first-child {
+  background-color:#996a6a;
+  color: white;
+}
+
+button:first-child:hover {
+  background-color: #a09090;
+}
+
+button:last-child {
+  background-color: orange;
+  color: white;
+}
+
+button:last-child:hover {
+  background-color:rgb(216, 187, 133);
+}
+
+p {
+  font-size: 16px;
+  color: #666;
+}
