@@ -1,0 +1,86 @@
+// This is your Prisma schema file,
+// Learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model
+model User {
+  id          Int      @id @default(autoincrement())
+  username    String   @default("") @map("user_name") 
+  email       String   @unique
+  phoneNumber String   @unique @default("") @map("phone_Number") 
+  role        Role     @default(customer) 
+  password    String
+  createdAt   DateTime @default(now()) 
+
+  // ✅ Back-reference: A user can have multiple bookings
+  bookings   Booking[] @relation("CustomerBookings")
+
+  // ✅ Back-reference: A service provider can have multiple bookings
+  providedBookings Booking[] @relation("ProviderBookings")
+}
+
+// Enum for user roles
+enum Role {
+  admin
+  customer
+  serviceProvider
+}
+
+model Service {
+  id           Int    @id @default(autoincrement())
+  name         String
+  service      String
+  availability String
+  price        Float
+  location     String
+  experience   String
+  phone        String
+  serviceImage String
+
+  createdAt DateTime @default(now())
+  status    String   @default("pending") 
+
+  // ✅ Back-reference: A service can have multiple bookings
+  bookings   Booking[]
+
+  // ✅ A service can have multiple ratings
+  ratings    Rating[]
+}
+
+model Booking {
+  id              Int      @id @default(autoincrement())
+  name            String
+  contact         String
+  serviceName     String
+  serviceProvider String
+  location        String
+  price           Float
+  createdAt       DateTime @default(now())
+// ✅ Make these fields optional to avoid migration errors
+  serviceId  Int?  
+  customerId Int?  
+  providerId Int?  
+
+  // ✅ Adjust relations accordingly
+  service   Service?  @relation(fields: [serviceId], references: [id])
+  customer  User?     @relation(name: "CustomerBookings", fields: [customerId], references: [id])
+  provider  User?     @relation(name: "ProviderBookings", fields: [providerId], references: [id])
+}
+
+
+model Rating {
+  id        Int      @id @default(autoincrement())
+  serviceId Int 
+  service   Service  @relation(fields: [serviceId], references: [id])
+  rating    Int
+  comment   String?
+  createdAt DateTime @default(now())
+}
